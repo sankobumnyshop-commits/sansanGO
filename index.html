@@ -1487,13 +1487,22 @@
             renderRekapan();
         }
 
-        // Init
+        // Init 
+  window.__firebase_config = {
+  apiKey: "AIzaSyD7lrtTxVmrl31USA9QCCZrgD6aYDZls_A",
+  authDomain: "sansankosan.firebaseapp.com",
+  projectId: "sansankosan",
+  storageBucket: "sansankosan.firebasestorage.app",
+  messagingSenderId: "239787614038",
+  appId: "1:239787614038:web:2cd6460893011a2ec940f7",
+  measurementId: "G-QX5PZDXWEL"};
+        window.__app_id = "sansankosan"; 
         loadLogo();
         loadStorage();
         window.updateOrderEstimate();
         renderCalcRows();
         updateAdminUI();
         initFirebase();
-    </script>
+      </script>
 </body>
 </html>
