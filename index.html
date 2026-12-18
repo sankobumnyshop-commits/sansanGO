@@ -223,7 +223,7 @@
                         <span class="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse"></span>
                         <span>Batch Aktif: <span id="active-batch-name-badge">Batch 1 - Des 2026</span></span>
                     </div>
-                    <h2 class="font-extrabold text-base text-san-dark">Form Order Katalog Kelinci</h2>
+                    <h2 class="font-extrabold text-base text-san-dark">Form Order Katalog sansan</h2>
                     <p class="text-xs text-san-dark/75 mt-0.5 pr-6">Isi detail pesananmu. Kalkulator total &amp; DP 50% otomatis jalan.</p>
                 </div>
             </div>
@@ -550,42 +550,7 @@
             { id: 'batch-1', name: 'Batch 1 - Des 2026', step: 3, isActive: true, createdAt: '2026-12-15' }
         ];
 
-        const SAMPLE_ORDERS = [
-            {
-                id: 'SS-001',
-                batchId: 'batch-1',
-                batchName: 'Batch 1 - Des 2026',
-                customerName: 'San-San',
-                whatsapp: '081234567891',
-                itemName: 'Tas Selempang Mini Ribbon',
-                variant: 'Warna ivory',
-                qty: 1,
-                unitPrice: 145000,
-                totalPrice: 145000,
-                paymentChoice: 'DP 50%',
-                paymentAmount: 72500,
-                paymentStatus: 'DP',
-                step: 3,
-                createdAt: '2026-12-16'
-            },
-            {
-                id: 'SS-002',
-                batchId: 'batch-1',
-                batchName: 'Batch 1 - Des 2026',
-                customerName: 'San-San (Teman)',
-                whatsapp: '085678901234',
-                itemName: 'Blind Box Plushie Bunny',
-                variant: 'Request box aman',
-                qty: 2,
-                unitPrice: 150000,
-                totalPrice: 300000,
-                paymentChoice: 'Full Payment',
-                paymentAmount: 300000,
-                paymentStatus: 'Lunas',
-                step: 3,
-                createdAt: '2026-12-17'
-            }
-        ];
+        const SAMPLE_ORDERS = [];
 
         let batches = [];
         let orders = [];
